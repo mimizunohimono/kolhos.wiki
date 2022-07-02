@@ -1,4 +1,4 @@
-# ルール
+# How to play KOLHOS
 
 ## 世界観
 
